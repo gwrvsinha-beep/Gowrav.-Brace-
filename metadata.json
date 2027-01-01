@@ -1,0 +1,6 @@
+{
+  "name": "Brace",
+  "description": "Minimal dark fitness coaching, habit tracking, and strength progression with Atlas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
